@@ -84,7 +84,7 @@ Version 10.0 has breaking changes. The major version follows the .NET version.
 
 ### System.Text.Json
 
-- The minimum `System.Text.Json` version changes from 9.0.0 to 10.0.15.
+- The minimum `System.Text.Json` version changes from 9.0.0 to 10.0.16.
 
 ### API
 
@@ -103,10 +103,10 @@ Version 10.0 replaces the static class `JwtService` with 2 interfaces. You can i
 
 Version 10.0 adds these dependencies for dependency injection and the clock:
 
-- `Microsoft.Extensions.DependencyInjection.Abstractions` 10.0.15
-- `Microsoft.Extensions.Options` 10.0.15
-- `Microsoft.Extensions.Options.DataAnnotations` 10.0.15
-- `Microsoft.Bcl.TimeProvider` 10.0.15
+- `Microsoft.Extensions.DependencyInjection.Abstractions` 10.0.16
+- `Microsoft.Extensions.Options` 10.0.16
+- `Microsoft.Extensions.Options.DataAnnotations` 10.0.16
+- `Microsoft.Bcl.TimeProvider` 10.0.16
 
 ## Using service
 
